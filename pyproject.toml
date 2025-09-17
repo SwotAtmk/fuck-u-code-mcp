@@ -1,0 +1,11 @@
+[project]
+name = "fuck-u-code-mcp"
+version = "0.1.0"
+description = "屎山代码质量分析工具 (Fuck-U-Code-MCP) - 一个基于MCP协议的代码质量分析服务"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "mcp[cli]>=1.14.0",
+    "flask>=2.0.0",
+]
